@@ -1,0 +1,24 @@
+# __pycache__ directories
+__pycache__/
+
+
+# Virtual environment directories
+venv/
+env/
+.env
+
+# Log files
+*.log
+
+# Instance folder (Flask configuration)
+instance/
+
+# Other system files
+.DS_Store
+
+# Personal notes or temporary files
+*.xlsx
+*.csv
+*.env
+# *.zip
+# *.db
